@@ -6,3 +6,125 @@
     <li><a href="register.html">Register</a></li>
   </ul>
 </nav>
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Event schedule, media highlights, venue map, and session details.">
+  <title>Schedule | Event &amp; Program</title>
+</head>
+<body>
+  <a href="#main">Skip to main content</a>
+
+  <header>
+    <p>Program &amp; Event Hub</p>
+    <nav aria-label="Primary navigation">
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="schedule.html" aria-current="page">Schedule</a></li>
+        <li><a href="register.html">Register</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main id="main">
+    <h1>Event Schedule</h1>
+    <p>Browse our daily sessions, listen to audio previews, and view venue details below.</p>
+
+    <section aria-labelledby="timetable-heading">
+      <h2 id="timetable-heading">Daily Timetable</h2>
+      <table>
+        <caption>Main Program Schedule</caption>
+        <thead>
+          <tr>
+            <th scope="col">Time</th>
+            <th scope="col">Session</th>
+            <th scope="col">Location</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <th scope="row">09:00 &ndash; 10:00</th>
+            <td>Opening Remarks &amp; Welcome</td>
+            <td>Main Hall</td>
+          </tr>
+          <tr>
+            <th scope="row">10:15 &ndash; 11:30</th>
+            <td>Foundations &amp; Best Practices</td>
+            <td>Room A</td>
+          </tr>
+          <tr>
+            <th scope="row">11:45 &ndash; 13:00</th>
+            <td>Hands-On Workshop</td>
+            <td>Lab 1</td>
+          </tr>
+          <tr>
+            <th scope="row">14:00 &ndash; 15:30</th>
+            <td>Panel Discussion</td>
+            <td>Main Hall</td>
+          </tr>
+          <tr>
+            <th scope="row">15:45 &ndash; 16:45</th>
+            <td>Closing &amp; Networking</td>
+            <td>Courtyard</td>
+          </tr>
+        </tbody>
+      </table>
+    </section>
+
+    <section aria-labelledby="gallery-heading">
+      <h2 id="gallery-heading">Highlights &amp; Media</h2>
+
+      <figure>
+        <img src="images/pexels-cottonbro-7428213.jpg" alt="Main hall prepared for the morning session">
+        <figcaption>Main hall setup before doors open.</figcaption>
+      </figure>
+
+      <figure>
+        <img src="images/pexels-mart-production-7668396.jpg" alt="Participants collaborating during a session">
+        <figcaption>Group session during the afternoon program.</figcaption>
+      </figure>
+
+      <h3>Video Preview</h3>
+      <video controls width="480">
+        <source src="media/highlights.mp4" type="video/mp4">
+        <p>Your browser does not support embedded video. <a href="media/highlights.mp4" download>Download the video file</a>.</p>
+      </video>
+
+      <h3>Audio Recap</h3>
+      <audio controls>
+        <source src="media/7679847-uhd_4096_2160_25fps.mp4" type="audio/mpeg">
+        <p>Your browser does not support embedded audio. <a href="media/7679847-uhd_4096_2160_25fps.mp4" download>Download the audio file</a>.</p>
+      </audio>
+    </section>
+
+    <section aria-labelledby="venue-heading">
+      <h2 id="venue-heading">Venue Location &amp; Notes</h2>
+
+      <iframe
+        title="Venue map"
+        src="https://www.openstreetmap.org/export/embed.html?bbox=38.74%2C9.00%2C38.78%2C9.04&amp;layer=mapnik"
+        width="480"
+        height="320">
+      </iframe>
+
+      <blockquote>
+        <p>Clear structure and accessible markup make web pages usable for everyone.</p>
+        <cite>Web Accessibility Initiative</cite>
+      </blockquote>
+
+      <h3>Example Markup</h3>
+      <pre><code>&lt;section&gt;
+  &lt;h2&gt;Session Notes&lt;/h2&gt;
+  &lt;p&gt;Arrive 15 minutes early.&lt;/p&gt;
+&lt;/section&gt;</code></pre>
+    </section>
+  </main>
+
+  <footer>
+    <p>&copy; 2026 Event &amp; Program. All rights reserved.</p>
+  </footer>
+</body>
+</html>

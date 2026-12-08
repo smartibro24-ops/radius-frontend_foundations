@@ -1,0 +1,33 @@
+.card {
+  background-color: var(--color-bg);
+  border-radius: var(--radius-md);
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.15);
+}
+
+.card__title { font-size: 1.5rem; font-weight: 700; }
+.card--featured { border-width: 4px; }
+
+.nav__link { padding: 0.6em 1em; color: var(--color-accent); }
+
+.hero {
+  height: 200px;
+  background-color: var(--color-primary);
+  background-image: linear-gradient(135deg, var(--color-primary), var(--color-accent));
+  background-size: cover;
+  background-position: center;
+}
+
+.avatar {
+  width: 80px;
+  height: 80px;
+  background-color: var(--color-primary);
+  border-radius: 50%;
+}
+
+.specials {
+  height: 120px;
+  border: 2px solid var(--color-accent);
+  margin: var(--space-md);
+  padding: var(--space-sm);
+  overflow: auto;
+}
